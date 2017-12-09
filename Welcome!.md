@@ -1,4 +1,4 @@
-<p>Приветствие<p>
-*** haxe
+Приветствие
+``` haxe
 String Hello = "Hello everybody!";
 cout « Hello;
